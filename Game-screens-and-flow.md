@@ -1,7 +1,7 @@
 # Here are some basic screens of the game
 
 ## 1. the Intro screen
-![intro screen](https://drive.google.com/open?id=1pBZJPQ_c9snRUWVfMmloR1ko3265ydPH)
+![intro screen](https://drive.google.com/file/d/1pBZJPQ_c9snRUWVfMmloR1ko3265ydPH/view)
 
 ## 2. start menu
 ![Start menu](https://drive.google.com/open?id=13-hw2mjF8wYxWPCLHTbjZFUtkaWXrW1l)
