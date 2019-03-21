@@ -1,7 +1,7 @@
 # Here are some basic screens of the game
 
 ## 1. the Intro screen
-![intro screen](intro.PNG)
+![intro screen](https://raw.githubusercontent.com/Brian3010/battleship/master/intro.PNG)
 
 ## 2. start menu
 ![Start menu](https://drive.google.com/open?id=13-hw2mjF8wYxWPCLHTbjZFUtkaWXrW1l)
